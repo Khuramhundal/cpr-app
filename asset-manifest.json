@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/cpr-app/static/css/main.5295616b.css",
+    "main.js": "/cpr-app/static/js/main.3d31b331.js",
+    "static/js/453.4bfbe98e.chunk.js": "/cpr-app/static/js/453.4bfbe98e.chunk.js",
+    "index.html": "/cpr-app/index.html",
+    "main.5295616b.css.map": "/cpr-app/static/css/main.5295616b.css.map",
+    "main.3d31b331.js.map": "/cpr-app/static/js/main.3d31b331.js.map",
+    "453.4bfbe98e.chunk.js.map": "/cpr-app/static/js/453.4bfbe98e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5295616b.css",
+    "static/js/main.3d31b331.js"
+  ]
+}
